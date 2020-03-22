@@ -36,7 +36,7 @@ O sistema tem como missão melhorar o fluxo de cadastro e de gerenciamento dos a
 Deste modo tem como principal objetivo:
    *Promover um melhor controle dos federados.  
 
-# 2 Requisitos do sistema
+## 2. Requisitos do sistema
 ### 2.1 Requisitos funcionais
 * O sistema devera permitir que o usuários realize um cadastro alunos. 
 
@@ -55,3 +55,25 @@ Deste modo tem como principal objetivo:
 * O sistema deve criar um codigo unico por aluno. 
 
 * O sistema deve criar um codigo unico por professor. 
+
+## 3. Regras de negócio
+* Existirão dois perfis de usuário: Usuário Comum (UC) e Usuário Administrador (ADM)
+
+* O ADM possuirá todas as funções que o Usuário Comum possui, com o adicional de poder criar outros Usuários Comuns.
+
+* O Usuário comum será capaz de cadastrar, pesquisar, editar e/ou inativar os dados de alunos, professores e entidades, e de emitir a carteirinha de filiado à Federação Piauiense de Judô tanto de alunos como de professores.
+
+ * Entidades são os estabelecimentos que usarão o sistema JitaKyoei.
+
+* Professores também podem ser alunos.
+
+* Os alunos devem possuir as seguintes informações cadastrais: ID, nome, registro CBJ, telefone 1, telefone 2, e-mail, CPF, RG, órgão emissor RG, rua da residência, número da residência, bairro da residência, estado, cidade, CEP e um campo de observações opcional
+
+* Os professores devem possuir as seguintes informações cadastrais: ID, nome, registro CBJ, telefone 1, telefone 2, e-mail, CPF, RG, órgão emissor RG, rua da residência, número da residência, bairro da residência, estado, cidade, CEP e um campo de observações opcional
+
+* As entidades devem possuir as seguintes informações cadastrais: nome, CNPJ, telefone 1, telefone 2, rua do estabelecimento, número do estabelecimento, bairro do estabelecimento, cidade, estado e CEP
+
+* A faixa de um aluno ou professor deve ser alterada manualmente pelo Usuário Comum responsável, após o discente se provar apto para o avanço de faixa.
+* Os campos de CPF, CNPJ e CEP fornecidos no momento do cadastro devem ser validados pelo aplicativo quanto à sua formatação antes de serem aceitos pelo sistema.
+
+* O registro de faixa dos alunos deve conter a cor e a data da entrega dela.
