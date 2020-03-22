@@ -11,20 +11,25 @@
 | Rafael Pereira   | 31647898  |
 
 
-## Indice
+## Indicie
 ------------------------------------
 * 1.[ Introdução](#1-introdução)
-     * 1.1 Historico de versões
+     * 1.1 Histórico de versões
      * 1.2 Objetivo do documento
+     * 1.3 Escopo do produto
+* 2.[ Requisitos do sistema](#2)
+     * 2.1 Requisitos funcionais
+* 3.[ Regras de negócio](#3)
 ------------------------------------
 
 ## 1. Introdução
 
-### 1.1 Historico de versões
+### 1.1 Histórico de versões
 
-| RESPONSAVEL        |    Descrição               |   Data/Versão    |
+| RESPONSÁVEL        |    Descrição               |   Data/Versão    |
 |--------------------|----------------------------|------------------|
 | Felipe Pena Sales  |  Criação dos documentos    |10/03/2020 / 1.0  |
+| Rafael Pereira da Silva  |  Adição das regras de negócio e ajuste dos elementos do indicie  |22/03/2020 / 1.1  |
 
 
 ### 1.2 Objetivo do documento
@@ -37,6 +42,7 @@ Deste modo tem como principal objetivo:
    *Promover um melhor controle dos federados.  
 
 ## 2. Requisitos do sistema
+
 ### 2.1 Requisitos funcionais
 * O sistema devera permitir que o usuários realize um cadastro alunos. 
 
