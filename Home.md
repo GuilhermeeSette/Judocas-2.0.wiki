@@ -21,6 +21,7 @@
      * 2.1 Requisitos funcionais
 * 3.[ Regras de negócio](#3)
 * 4.[ Diagramas](#4)
+     * 4.1 Diagrama de Classes
 ------------------------------------
 
 ## 1. Introdução
