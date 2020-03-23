@@ -20,6 +20,7 @@
 * 2.[ Requisitos do sistema](#2)
      * 2.1 Requisitos funcionais
 * 3.[ Regras de negócio](#3)
+* 4.[ Diagramas](#4)
 ------------------------------------
 
 ## 1. Introdução
@@ -83,3 +84,9 @@ Deste modo tem como principal objetivo:
 * Os campos de CPF, CNPJ e CEP fornecidos no momento do cadastro devem ser validados pelo aplicativo quanto à sua formatação antes de serem aceitos pelo sistema.
 
 * O registro de faixa dos alunos deve conter a cor e a data da entrega dela.
+
+## 4. Diagramas
+
+## 4.1 Diagrama de Classes
+
+`![Diagrama de Classes](https://drive.google.com/open?id=1DVVzdXjJPhR-NZDKlA-BnxOD0XoJ6JuO)`
