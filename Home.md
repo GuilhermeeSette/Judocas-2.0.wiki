@@ -87,6 +87,6 @@ Deste modo tem como principal objetivo:
 
 ## 4. Diagramas
 
-## 4.1 Diagrama de Classes
+### 4.1 Diagrama de Classes
 
-`![Diagrama de Classes](https://drive.google.com/open?id=1DVVzdXjJPhR-NZDKlA-BnxOD0XoJ6JuO)`
+[Diagrama de Classes](https://drive.google.com/open?id=1DVVzdXjJPhR-NZDKlA-BnxOD0XoJ6JuO)
