@@ -19,6 +19,7 @@
      * 1.3 Escopo do produto
 * 2.[ Requisitos do sistema](#2)
      * 2.1 Requisitos funcionais
+     * 2.2 Requisitos Não funcionais
 * 3.[ Regras de negócio](#3)
 * 4.[ Diagramas](#4)
      * 4.1 Diagrama de Classes
@@ -72,6 +73,7 @@ Deste modo tem como principal objetivo:
 
 * Usuários Administradores terão permissão para manipular qualquer informação no sistema.
 
+### 2.2 Requisitos Não funcionais
 
 ## 3. Regras de negócio
 * Existirão dois perfis de usuário: Usuário Comum (UC) e Usuário Administrador (ADM)
