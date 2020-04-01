@@ -65,10 +65,6 @@ Deste modo tem como principal objetivo:
 
 * O sistema deve criar um código único por professor. 
 
-* O sistema deve garantir a integridade e segurança das informações pessoais dos alunos, professores e entidades. 
-
-* O sistema deve segmentar as permissões de acesso entre os usuários comuns e usuários administradores.
-
 * O sistema permitirá que usuários Administradores manipulem informações de usuários comuns.
 
 * O sistema permitirá que usuários Administradores manipulem informações de outros usuários Administradores.
@@ -76,6 +72,14 @@ Deste modo tem como principal objetivo:
 * Usuários Administradores terão permissão para manipular qualquer informação no sistema.
 
 ### 2.2 Requisitos Não funcionais
+* O sistema deve garantir a integridade e segurança das informações pessoais dos alunos, professores e entidades.
+
+* O sistema deve segmentar as permissões de acesso entre os usuários comuns e usuários administradores.
+
+* O sistema terá uma interface simples e auto-explicativa.
+
+* O sistema será uma aplicação web, onde para acessa-lo será necessário ter o link da aplicação e preencher as credenciais de usuário. 
+
 
 ## 3. Regras de negócio
 * Existirão dois perfis de usuário: Usuário Comum (UC) e Usuário Administrador (ADM)
