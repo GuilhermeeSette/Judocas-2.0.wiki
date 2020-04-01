@@ -65,7 +65,7 @@ Deste modo tem como principal objetivo:
 
 * O sistema deve criar um código único por professor. 
 
-* O sistema deve garantir a integridade e segurança das informações pessoais dos alunos e professores. 
+* O sistema deve garantir a integridade e segurança das informações pessoais dos alunos, professores e entidades. 
 
 * O sistema deve segmentar as permissões de acesso entre os usuários comuns e usuários administradores.
 
