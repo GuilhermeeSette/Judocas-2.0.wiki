@@ -58,11 +58,20 @@ Deste modo tem como principal objetivo:
 
 * O sistema devera permitir que o usuários editem o cadastro de professores. 
 
-* O sistema deve criar um codigo unico por aluno. 
+* O sistema deve criar um código único por aluno. 
 
-* O sistema deve criar um codigo unico por aluno. 
+* O sistema deve criar um código único por aluno. 
 
-* O sistema deve criar um codigo unico por professor. 
+* O sistema deve criar um código único por professor. 
+
+* O sistema deve segmentar as permissões de acesso entre os usuários comuns e usuários administradores.
+
+* O sistema permitirá que usuários Administradores manipulem informações de usuários comuns.
+
+* O sistema permitirá que usuários Administradores manipulem informações de outros usuários Administradores.
+
+* Usuários Administradores terão permissão para manipular qualquer informação no sistema.
+
 
 ## 3. Regras de negócio
 * Existirão dois perfis de usuário: Usuário Comum (UC) e Usuário Administrador (ADM)
@@ -71,7 +80,7 @@ Deste modo tem como principal objetivo:
 
 * O Usuário comum será capaz de cadastrar, pesquisar, editar e/ou inativar os dados de alunos, professores e entidades, e de emitir a carteirinha de filiado à Federação Piauiense de Judô tanto de alunos como de professores.
 
- * Entidades são os estabelecimentos que usarão o sistema JitaKyoei.
+* Entidades são os estabelecimentos que usarão o sistema JitaKyoei.
 
 * Professores também podem ser alunos.
 
@@ -82,6 +91,7 @@ Deste modo tem como principal objetivo:
 * As entidades devem possuir as seguintes informações cadastrais: nome, CNPJ, telefone 1, telefone 2, rua do estabelecimento, número do estabelecimento, bairro do estabelecimento, cidade, estado e CEP
 
 * A faixa de um aluno ou professor deve ser alterada manualmente pelo Usuário Comum responsável, após o discente se provar apto para o avanço de faixa.
+
 * Os campos de CPF, CNPJ e CEP fornecidos no momento do cadastro devem ser validados pelo aplicativo quanto à sua formatação antes de serem aceitos pelo sistema.
 
 * O registro de faixa dos alunos deve conter a cor e a data da entrega dela.
