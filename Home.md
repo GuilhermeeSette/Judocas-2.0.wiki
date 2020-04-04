@@ -10,6 +10,38 @@
 | Luiz Henrique    | 41719468  |
 | Rafael Pereira   | 31647898  |
 
+-> Repositório: [GitHub](https://github.com/GuilhermeeSette/Judocas-2.0)
+
+-> Ambiente de Produção: [App](https://judocas.herokuapp.com/)
+
+-> Board de Gerenciamento: [Board](https://github.com/GuilhermeeSette/Judocas-2.0/projects/1)
+
+**Stack**
+---
+- Ruby on Rails
+- HTML
+- CSS
+- JavaScript
+- PostgreSQL
+
+Hospedado em [Heroku](www.heroku.com)
+&nbsp;
+
+**Setup local**
+---
+> É preciso ter postgreSQL instalado em sua máquina.
+
+No arquivo `database.yml` mudar os campos `username` e `password` para as credenciais de seu banco.
+
+`git clone <url_projeto>`
+
+`bundle install`
+
+`rails db:setup`
+
+`rails db:migrate`
+
+`rails server
 
 ## Indicie
 ------------------------------------
@@ -24,6 +56,7 @@
 * 4.[ Diagramas](#4)
      * 4.1 Diagrama de Classes
 * 5.[ Arquitetura](#5)
+* 6.[ Setup Local](#6)
 ------------------------------------
 
 ## 1. Introdução
@@ -112,3 +145,5 @@ Deste modo tem como principal objetivo:
 ## 5. Arquitetura
 
 ### [Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
+
+`
