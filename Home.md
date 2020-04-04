@@ -150,6 +150,6 @@ Deste modo tem como principal objetivo:
 
 ## 6. Prototipo
 
-### 6.1 [Prototipo de alta fidelidade] (https://drive.google.com/file/d/1JyyoGxUYkgO3ONphpcLfohMvjANBC6u3/view?usp=sharing) 
+### 6.1 [Prototipo de alta fidelidade](https://drive.google.com/file/d/1JyyoGxUYkgO3ONphpcLfohMvjANBC6u3/view?usp=sharing) 
 
 `
