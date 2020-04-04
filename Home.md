@@ -148,4 +148,8 @@ Deste modo tem como principal objetivo:
 
 ### >[Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
 
+## 6. Prototipo
+
+### 6.1 [Prototipo de alta fidelidade] (https://drive.google.com/file/d/1JyyoGxUYkgO3ONphpcLfohMvjANBC6u3/view?usp=sharing) 
+
 `
