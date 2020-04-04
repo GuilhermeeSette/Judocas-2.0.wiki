@@ -23,6 +23,7 @@
 * 3.[ Regras de negócio](#3)
 * 4.[ Diagramas](#4)
      * 4.1 Diagrama de Classes
+* 5.[ Arquitetura](#5)
 ------------------------------------
 
 ## 1. Introdução
@@ -108,4 +109,6 @@ Deste modo tem como principal objetivo:
 
 ### 4.1 [Diagrama de Classes](https://drive.google.com/file/d/1XB49YOAwjMRBKfjG2lG3o8P-2gJZ7KrU/view?usp=sharing)
 
+## 5. Arquitetura
 
+### [Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
