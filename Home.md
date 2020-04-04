@@ -10,6 +10,8 @@
 | Luiz Henrique    | 41719468  |
 | Rafael Pereira   | 31647898  |
 
+## Informações técnicas do software
+------------------------------------
 -> Repositório: [GitHub](https://github.com/GuilhermeeSette/Judocas-2.0)
 
 -> Ambiente de Produção: [App](https://judocas.herokuapp.com/)
