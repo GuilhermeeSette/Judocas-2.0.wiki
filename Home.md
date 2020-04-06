@@ -10,40 +10,6 @@
 | Luiz Henrique    | 41719468  |
 | Rafael Pereira   | 31647898  |
 
-## Informações técnicas do software
-------------------------------------
--> Repositório: [GitHub](https://github.com/GuilhermeeSette/Judocas-2.0)
-
--> Ambiente de Produção: [App](https://judocas.herokuapp.com/)
-
--> Board de Gerenciamento: [Board](https://github.com/GuilhermeeSette/Judocas-2.0/projects/1)
-
-**Stack**
----
-- Ruby on Rails
-- HTML
-- CSS
-- JavaScript
-- PostgreSQL
-
-Hospedado em [Heroku](www.heroku.com)
-&nbsp;
-
-**Setup local**
----
-> É preciso ter postgreSQL instalado em sua máquina.
-
-No arquivo `database.yml` mudar os campos `username` e `password` para as credenciais de seu banco.
-
-`git clone <url_projeto>`
-
-`bundle install`
-
-`rails db:setup`
-
-`rails db:migrate`
-
-`rails server
 
 ## Indicie
 ------------------------------------
@@ -51,6 +17,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
      * 1.1 Histórico de versões
      * 1.2 Objetivo do documento
      * 1.3 Escopo do produto
+     * 1.4 Informações técnicas do software
 * 2.[ Requisitos do sistema](#2)
      * 2.1 Requisitos funcionais
      * 2.2 Requisitos Não funcionais
@@ -80,6 +47,43 @@ O sistema tem como missão melhorar o fluxo de cadastro e de gerenciamento dos a
 Deste modo tem como principal objetivo:
    *Promover um melhor controle dos federados.  
 
+
+### 1.4 Informações técnicas do software
+------------------------------------
+-> Repositório: [GitHub](https://github.com/GuilhermeeSette/Judocas-2.0)
+
+-> Ambiente de Produção: [App](https://judocas.herokuapp.com/)
+
+-> Board de Gerenciamento: [Board](https://github.com/GuilhermeeSette/Judocas-2.0/projects/1)
+
+### Stack
+---
+- Ruby on Rails
+- HTML
+- CSS
+- JavaScript
+- PostgreSQL
+
+Hospedado em [Heroku](www.heroku.com)
+&nbsp;
+
+### Setup local
+---
+> É preciso ter postgreSQL instalado em sua máquina.
+
+No arquivo `database.yml` mudar os campos `username` e `password` para as credenciais de seu banco.
+
+`git clone <url_projeto>`
+
+`bundle install`
+
+`rails db:setup`
+
+`rails db:migrate`
+
+`rails server
+
+
 ## 2. Requisitos do sistema
 
 ### 2.1 Requisitos funcionais
@@ -91,13 +95,13 @@ Deste modo tem como principal objetivo:
 
 * O sistema devera permitir que o usuários editem o cadastro de professores. 
 
-* O sistema devera permitir que o usuários editem o cadastro de professores. 
+* O sistema devera permitir que o usuários editem o cadastro de alunos. 
 
-* O sistema devera permitir que o usuários editem o cadastro de professores. 
-
-* O sistema deve criar um código único por aluno. 
+* O sistema devera permitir que o usuários editem o cadastro de entidades. 
 
 * O sistema deve criar um código único por aluno. 
+
+* O sistema deve criar um código único por entidade. 
 
 * O sistema deve criar um código único por professor. 
 
@@ -106,6 +110,26 @@ Deste modo tem como principal objetivo:
 * O sistema permitirá que usuários Administradores manipulem informações de outros usuários Administradores.
 
 * Usuários Administradores terão permissão para manipular qualquer informação no sistema.
+
+* O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
+
+* O sistema deve listar as entidades e informar a quantidade de alunos para cada entidade. 
+
+* O usuário do sistema poderá fazer buscas dos alunos. 
+
+* O usuário do sistema poderá fazer buscas dos professores.
+
+* O usuário do sistema poderá fazer buscas dos entidades.
+
+* O sistema permitirá que alunos virem professores.
+
+* O sistema permitirá que professores também virem alunos.
+
+* O sistema informará a cor da faixa de cada Aluno.  
+
+* Ao editar a faixa do Aluno ou do professor o sistema deverá atualizar o registro CBJ(registro da Confederação Brasileira de Judô).  
+
+* O usuário do sistema poderá informar observação sobre os alunos. 
 
 ### 2.2 Requisitos Não funcionais
 * O sistema deve garantir a integridade e segurança das informações pessoais dos alunos, professores e entidades.
