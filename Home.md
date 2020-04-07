@@ -24,6 +24,8 @@
 * 3.[ Regras de negócio](#3)
 * 4.[ Diagramas](#4)
      * 4.1 Diagrama de Classes
+     * 4.2 Diagrama de Casos de uso
+          * 4.2.1 Formulário do Diagrama de Casos de uso
 * 5.[ Arquitetura](#5)
 * 6.[ Setup Local](#6)
 ------------------------------------
