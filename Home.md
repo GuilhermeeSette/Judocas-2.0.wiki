@@ -138,6 +138,10 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * O sistema terá uma interface simples e auto-explicativa.
 
+* O sistema deve oferecer uma boa usabilidade ao usuário Final.
+
+* O sistema deve garantir uma boa performance ao usuário Final.
+
 * O sistema será uma aplicação web, onde para acessa-lo será necessário ter o link da aplicação e preencher as credenciais de usuário. 
 
 
