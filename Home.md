@@ -26,7 +26,7 @@
      * 4.1 Diagrama de Classes
      * 4.2 Diagrama de Casos de uso
           * 4.2.1 Formulário do Diagrama de Casos de uso
-* 5.[ Arquitetura](#5)
+* 5.[ Documentação](#5)
 * 6.[ Setup Local](#6)
 ------------------------------------
 
@@ -178,9 +178,10 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ### 4.2 [Diagrama de Casos de Uso](https://drive.google.com/open?id=1lu9988_mL8Cds7OHWXPrNBOUgnSeIUXT)
 #### 4.2.1 [formulário de Casos de Uso](https://drive.google.com/open?id=1y1RpJHXiNqhZTWynNj37nRJURF2x7k7q)
 
-## 5. Arquitetura
+## 5. Documentação
 
-### >[Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
+### 5.1[Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
+### 5.2[Cronograma](https://drive.google.com/open?id=1HRon_VUEwWR63t9rT13P2QaN2KG_eRCN)
 
 ## 6. Prototipo
 
