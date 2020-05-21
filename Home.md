@@ -113,10 +113,6 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * - [x] O sistema permitirá que usuários Administradores manipulem informações de usuários comuns.
 
-* - [x] O sistema permitirá que usuários Administradores manipulem informações de outros usuários Administradores.
-
-* - [x] Usuários Administradores terão permissão para manipular qualquer informação no sistema.
-
 * - [x] O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
 
 * - [x] O sistema deve listar as entidades e informar a quantidade de alunos para cada entidade. 
