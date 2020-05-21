@@ -92,49 +92,49 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ## 2. Requisitos do sistema
 
 ### 2.1 Requisitos funcionais
-* O sistema devera permitir que o usuários realize um cadastro alunos. 
+* - [x] O sistema devera permitir que os usuários realize um cadastro alunos. 
 
-* O sistema devera permitir que o usuários cadastre professores. 
+* - [x] O sistema devera permitir que os usuários cadastre professores. 
 
-* O sistema devera permitir que o usuários cadastre entidades. 
+* - [x] O sistema devera permitir que os usuários cadastre entidades. 
 
-* O sistema devera permitir que o usuários editem o cadastro de professores. 
+* - [x] O sistema devera permitir que os usuários editem o cadastro de professores. 
 
-* O sistema devera permitir que o usuários editem o cadastro de alunos. 
+* - [x] O sistema devera permitir que os usuários editem o cadastro de alunos. 
 
-* O sistema devera permitir que o usuários editem o cadastro de entidades. 
+* - [x] O sistema devera permitir que os usuários editem o cadastro de entidades. 
 
-* O sistema deve criar um código único por aluno. 
+* - [ ] O sistema deve criar um código único por aluno. 
 
-* O sistema deve criar um código único por entidade. 
+* - [ ] O sistema deve criar um código único por entidade. 
 
-* O sistema deve criar um código único por professor. 
+* - [ ] O sistema deve criar um código único por professor. 
 
-* O sistema permitirá que usuários Administradores manipulem informações de usuários comuns.
+* - [x] O sistema permitirá que usuários Administradores manipulem informações de usuários comuns.
 
-* O sistema permitirá que usuários Administradores manipulem informações de outros usuários Administradores.
+* - [x] O sistema permitirá que usuários Administradores manipulem informações de outros usuários Administradores.
 
-* Usuários Administradores terão permissão para manipular qualquer informação no sistema.
+* - [x] Usuários Administradores terão permissão para manipular qualquer informação no sistema.
 
-* O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
+* - [x] O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
 
-* O sistema deve listar as entidades e informar a quantidade de alunos para cada entidade. 
+* - [x] O sistema deve listar as entidades e informar a quantidade de alunos para cada entidade. 
 
-* O usuário do sistema poderá fazer buscas dos alunos. 
+* - [x] O usuário do sistema poderá fazer buscas dos alunos. 
 
-* O usuário do sistema poderá fazer buscas dos professores.
+* - [x] O usuário do sistema poderá fazer buscas dos professores.
 
-* O usuário do sistema poderá fazer buscas dos entidades.
+* - [x] O usuário do sistema poderá fazer buscas dos entidades.
 
-* O sistema permitirá que alunos virem professores.
+* - [ ] O sistema permitirá que alunos virem professores.
 
-* O sistema permitirá que professores também virem alunos.
+* - [ ] O sistema permitirá que professores também virem alunos.
 
-* O sistema informará a cor da faixa de cada Aluno.  
+* - [x] O sistema informará a cor da faixa de cada Aluno.  
 
-* Ao editar a faixa do Aluno ou do professor o sistema deverá atualizar o registro CBJ(registro da Confederação Brasileira de Judô).  
+* - [ ] Ao editar a faixa do Aluno ou do professor o sistema deverá atualizar o registro CBJ(registro da Confederação Brasileira de Judô).  
 
-* O usuário do sistema poderá informar observação sobre os alunos. 
+* - [x] O usuário do sistema poderá informar observação sobre os alunos. 
 
 ### 2.2 Requisitos Não funcionais
 * O sistema deve garantir a integridade e segurança das informações pessoais dos alunos, professores e entidades.
