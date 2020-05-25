@@ -187,6 +187,6 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 ## 6. Protótipo
 
-### 6.1 [Protótipo de alta fidelidade](https://drive.google.com/file/d/1JyyoGxUYkgO3ONphpcLfohMvjANBC6u3/view?usp=sharing) 
+### 6.1 [Protótipo de alta fidelidade](https://drive.google.com/file/d/1QaZv5jqyTcd-Z2doF4SYJODeLwHDVlOV/view?usp=sharing) 
 
 `
