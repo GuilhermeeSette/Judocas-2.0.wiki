@@ -26,7 +26,7 @@
      * 4.1 Diagrama de Classes
      * 4.2 Diagrama de Casos de uso
           * 4.2.1 Formulário do Diagrama de Casos de uso
-     * 4.3 Diagrama de Sequencia
+     * 4.3 Diagrama de Sequência
 * 5.[ Documentação](#5)
      * 5.1 Arquitetura
      * 5.2 Cronograma
@@ -178,7 +178,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ### 4.2 [Diagrama de Casos de Uso](https://drive.google.com/open?id=1suWAOj7Hfj-iw2dgDO9YEX-SZamhXOLg)
 #### 4.2.1 [formulário de Casos de Uso](https://drive.google.com/open?id=1WQhTWEmp6o376sRmuQYDlhd4kRY64H8H)
 
-### 4.3 [Diagrama de Sequencia](https://drive.google.com/open?id=1HNpB4A0NcOcc97dqjNrmQonpqIuUkZoe)
+### 4.3 [Diagrama de Sequência](https://drive.google.com/open?id=1HNpB4A0NcOcc97dqjNrmQonpqIuUkZoe)
 
 ## 5. Documentação
 
