@@ -183,7 +183,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ## 5. Documentação
 
 ### 5.1 [Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
-### 5.2 [Cronograma](https://drive.google.com/open?id=1HRon_VUEwWR63t9rT13P2QaN2KG_eRCN)
+### 5.2 [Cronograma](https://drive.google.com/drive/folders/1i0Iq9_XgzxDe7iRkTkDcoZMLWRAxY3ks)
 
 ## 6. Protótipo
 
