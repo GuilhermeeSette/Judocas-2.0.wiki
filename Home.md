@@ -32,6 +32,7 @@
      * 5.2 Cronograma
      * 5.3 Checklist
 * 6.[ Protótipo](#6)
+     * 6.1 Protótipo de Alta
 ------------------------------------
 
 ## 1. Introdução
