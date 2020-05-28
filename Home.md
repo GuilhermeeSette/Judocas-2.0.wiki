@@ -30,6 +30,7 @@
 * 5.[ Documentação](#5)
      * 5.1 Arquitetura
      * 5.2 Cronograma
+     * 5.3 Checklist
 * 6.[ Protótipo](#6)
 ------------------------------------
 
@@ -184,6 +185,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 ### 5.1 [Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
 ### 5.2 [Cronograma](https://drive.google.com/open?id=1B9nm3i8V4FKENg8TOxfc8798dLf-FxLS)
+### 5.3 [Checklist](https://drive.google.com/file/d/1IdwhMqohDw7ktO8bmHBWci2Oub3wT3zw/view?usp=sharing)
 
 ## 6. Protótipo
 
