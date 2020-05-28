@@ -114,8 +114,6 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * - [ ] O sistema deve criar um código único por professor. 
 
-* - [x] O sistema permitirá que usuários Administradores manipulem informações de usuários comuns.
-
 * - [x] O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
 
 * - [x] O sistema deve listar as entidades e informar a quantidade de alunos para cada entidade. 
