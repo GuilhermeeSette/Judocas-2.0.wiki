@@ -126,7 +126,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * - [x] O usuário do sistema poderá fazer buscas dos entidades.
 
-* - [ ] O sistema permitirá que alunos virem professores.
+* - [x] O sistema permitirá que alunos virem professores.
 
 * - [ ] O sistema permitirá que professores também virem alunos.
 
