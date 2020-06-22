@@ -179,7 +179,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 ## 4. Diagramas
 
-### 4.1 [Diagrama de Classes](https://drive.google.com/open?id=1nDeKKmH8Qepwtol_M-D4OSgOxCXunukJ)
+### 4.1 [Diagrama de Classes](https://drive.google.com/file/d/1Z1swi1NGj-TBwoPz--yH3UHymghfqCvG/view?usp=sharing)
 
 ### 4.2 [Diagrama de Casos de Uso](https://drive.google.com/open?id=1suWAOj7Hfj-iw2dgDO9YEX-SZamhXOLg)
 #### 4.2.1 [formulário de Casos de Uso](https://drive.google.com/open?id=1WQhTWEmp6o376sRmuQYDlhd4kRY64H8H)
