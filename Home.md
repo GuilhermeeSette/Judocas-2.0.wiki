@@ -34,8 +34,8 @@
 * 6.[ Protótipo](#6)
      * 6.1 Protótipo de Alta
 * 7.[Qualidade de Software](#7)
-     *7.1 Qualidade de Servidor
-     *7.2 Dashboard Codacy
+     * 7.1 Qualidade de Servidor
+     * 7.2 Dashboard Codacy
 ------------------------------------
 
 ## 1. Introdução
@@ -99,23 +99,24 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ## 2. Requisitos do sistema
 
 ### 2.1 Requisitos funcionais
-* - [x] O sistema devera permitir que os usuários realize um cadastro alunos. 
 
-* - [x] O sistema devera permitir que os usuários cadastre professores. 
+* - [x] O sistema devera informar a quantidade de alunos por cor de faixa.
+
+* - [x] O sistema devera permitir que os usuários realize um cadastro de judocas. 
+
+* - [ ] O sistema devera distinguir os judocas entre alunos e professores.
 
 * - [x] O sistema devera permitir que os usuários cadastre entidades. 
 
-* - [x] O sistema devera permitir que os usuários editem o cadastro de professores. 
+* - [x] O sistema devera permitir que os usuários editem as informações de professores. 
 
-* - [x] O sistema devera permitir que os usuários editem o cadastro de alunos. 
+* - [x] O sistema devera permitir que os usuários editem as informações de alunos. 
 
-* - [x] O sistema devera permitir que os usuários editem o cadastro de entidades. 
+* - [x] O sistema devera permitir que os usuários editem as informações de entidades. 
 
-* - [ ] O sistema deve criar um código único por aluno. 
+* - [ ] O sistema deve criar um código único por judoca. 
 
 * - [ ] O sistema deve criar um código único por entidade. 
-
-* - [ ] O sistema deve criar um código único por professor. 
 
 * - [x] O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
 
@@ -148,13 +149,15 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * O sistema deve garantir uma boa performance ao usuário Final.
 
+* O sistema deve possuir uma boa qualidade de SOFTWARE, medido pelo SONARQUBE.
+
+* O sistema deve possuir uma boa qualidade do servidor.
+
 * O sistema será uma aplicação web, onde para acessa-lo será necessário ter o link da aplicação e preencher as credenciais de usuário. 
 
 
 ## 3. Regras de negócio
-* Existirão dois perfis de usuário: Usuário Comum (UC) e Usuário Administrador (ADM)
-
-* O ADM possuirá todas as funções que o Usuário Comum possui, com o adicional de poder criar outros Usuários Comuns.
+* Existira um perfil de usuário: Usuário Comum (UC).
 
 * O Usuário comum será capaz de cadastrar, pesquisar, editar e/ou inativar os dados de alunos, professores e entidades, e de emitir a carteirinha de filiado à Federação Piauiense de Judô tanto de alunos como de professores.
 
