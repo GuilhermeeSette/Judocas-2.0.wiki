@@ -33,6 +33,9 @@
      * 5.3 Checklist
 * 6.[ Protótipo](#6)
      * 6.1 Protótipo de Alta
+* 7.[Qualidade de Software](#7)
+     *7.1 Qualidade de Servidor
+     *7.2 Dashboard Codacy
 ------------------------------------
 
 ## 1. Introdução
@@ -190,4 +193,8 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 ### 6.1 [Protótipo de alta fidelidade](https://drive.google.com/file/d/1QaZv5jqyTcd-Z2doF4SYJODeLwHDVlOV/view?usp=sharing) 
 
+## 7. Qualidade de Software
+
+### 7.1 [Qualidade de Servidor](https://drive.google.com/file/d/1N9KD1HK3fPwnenhRnHm3z9gsYUuwfrhT/view?usp=sharing)
+### 7.2 [Dashboard](https://app.codacy.com/manual/GuilhermeeSette/Judocas-2.0/dashboard)
 `
