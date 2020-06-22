@@ -189,7 +189,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ## 5. Documentação
 
 ### 5.1 [Arquitetura](https://drive.google.com/open?id=1WpQ8xknQmsa2wf-tZjY55T5QCm_mPtfn)
-### 5.2 [Cronograma](https://drive.google.com/open?id=1B9nm3i8V4FKENg8TOxfc8798dLf-FxLS)
+### 5.2 [Cronograma](https://drive.google.com/file/d/1c4WhU66YsfBJsermZImDrgaXIKX7dvzJ/view?usp=sharing)
 ### 5.3 [Checklist](https://drive.google.com/file/d/1IdwhMqohDw7ktO8bmHBWci2Oub3wT3zw/view?usp=sharing)
 
 ## 6. Protótipo
@@ -199,5 +199,5 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ## 7. Qualidade de Software
 
 ### 7.1 [Qualidade de Servidor](https://drive.google.com/file/d/1N9KD1HK3fPwnenhRnHm3z9gsYUuwfrhT/view?usp=sharing)
-### 7.2 [Dashboard](https://app.codacy.com/manual/GuilhermeeSette/Judocas-2.0/dashboard)
+### 7.2 [Qualidade de Software](https://app.codacy.com/manual/GuilhermeeSette/Judocas-2.0/dashboard)
 `
