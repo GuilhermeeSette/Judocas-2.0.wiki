@@ -149,7 +149,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * O sistema deve garantir uma boa performance ao usuário Final.
 
-* O sistema deve possuir uma boa qualidade de SOFTWARE, medido pelo SONARQUBE.
+* O sistema deve possuir uma boa qualidade de SOFTWARE, medido pelo Codacy.
 
 * O sistema deve possuir uma boa qualidade do servidor.
 
