@@ -26,7 +26,7 @@
      * 4.1 Diagrama de Classes
      * 4.2 Diagrama de Casos de uso
           * 4.2.1 Formulário do Diagrama de Casos de uso
-     * 4.3 Diagrama de Sequência
+     * 4.3 Diagrama de Sequência da promoção de Aluno/Professor
 * 5.[ Documentação](#5)
      * 5.1 Arquitetura
      * 5.2 Cronograma
@@ -184,7 +184,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 ### 4.2 [Diagrama de Casos de Uso](https://drive.google.com/file/d/1MnOX_hX8GK-ODAzMunZPDaB5crK7T6Jj/view?usp=sharing)
 #### 4.2.1 [formulário de Casos de Uso](https://drive.google.com/file/d/1WQhTWEmp6o376sRmuQYDlhd4kRY64H8H/view?usp=sharing)
 
-### 4.3 [Diagrama de Sequência](https://drive.google.com/open?id=1HNpB4A0NcOcc97dqjNrmQonpqIuUkZoe)
+### 4.3 [Diagrama de Sequência](https://drive.google.com/file/d/1FD3r1bMKdeJ-QepfNHBcqojnfxvgcWvE/view?usp=sharing)
 
 ## 5. Documentação
 
