@@ -50,6 +50,7 @@
 | Felipe Pena Sales  |  Finalização dos requisitos  |05/04/2020 / 1.3  |
 | Rafael Pereira da Silva  |  Adição de Check Status nos Requisitos Funcionais  |21/05/2020 / 1.4  |
 | Bruno Fiore Negreiros  |  Atualização dos Diagramas  |23/05/2020 / 1.5  |
+| Bruno Fiore Negreiros  |  Revisão Geral de Coerência  |23/06/2020 / 1.6  |
 ### 1.2 Objetivo do documento
 Este documento contempla as informações relevantes relacionadas à construção da aplicação web Judocas 2.0. Ele será utilizado pela equipe de desenvolvedores, durante a fase de desenvolvimento do sistema, além de servir de fonte de consulta para os demais integrantes do grupo ao longo do projeto.
 
