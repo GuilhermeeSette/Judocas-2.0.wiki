@@ -155,7 +155,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * O Usuário comum será capaz de cadastrar, pesquisar, editar e/ou inativar os dados de alunos, professores e entidades, e de emitir a carteirinha de filiado à Federação Piauiense de Judô tanto de alunos como de professores.
 
-* Entidades são os estabelecimentos que usarão o sistema JotaKyoei.
+* Entidades são os estabelecimentos que usarão o sistema JitaKyoei.
 
 * Professores também podem ser alunos.
 
