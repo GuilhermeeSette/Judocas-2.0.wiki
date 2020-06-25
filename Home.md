@@ -105,7 +105,7 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * - [x] O sistema devera permitir que os usuários realize um cadastro de judocas. 
 
-* - [ ] O sistema devera distinguir os judocas entre alunos e professores.
+* - [x] O sistema devera distinguir os judocas entre alunos e professores.
 
 * - [x] O sistema devera permitir que os usuários cadastre entidades. 
 
@@ -114,10 +114,6 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 * - [x] O sistema devera permitir que os usuários editem as informações de alunos. 
 
 * - [x] O sistema devera permitir que os usuários editem as informações de entidades. 
-
-* - [ ] O sistema deve criar um código único por judoca. 
-
-* - [ ] O sistema deve criar um código único por entidade. 
 
 * - [x] O sistema deve listar os professores e informar a quantidade de alunos para cada professor. 
 
@@ -131,11 +127,9 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 * - [x] O sistema permitirá que alunos virem professores.
 
-* - [ ] O sistema permitirá que professores também virem alunos.
+* - [x] O sistema permitirá que professores também virem alunos.
 
 * - [x] O sistema informará a cor da faixa de cada Aluno.  
-
-* - [ ] Ao editar a faixa do Aluno ou do professor o sistema deverá atualizar o registro CBJ(registro da Confederação Brasileira de Judô).  
 
 * - [x] O usuário do sistema poderá informar observação sobre os alunos. 
 
