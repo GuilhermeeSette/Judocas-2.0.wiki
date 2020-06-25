@@ -152,11 +152,10 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 
 
 ## 3. Regras de negócio
-* Existira um perfil de usuário: Usuário Comum (UC).
 
 * O Usuário comum será capaz de cadastrar, pesquisar, editar e/ou inativar os dados de alunos, professores e entidades, e de emitir a carteirinha de filiado à Federação Piauiense de Judô tanto de alunos como de professores.
 
-* Entidades são os estabelecimentos que usarão o sistema JitaKyoei.
+* Entidades são os estabelecimentos que usarão o sistema JotaKyoei.
 
 * Professores também podem ser alunos.
 
@@ -169,8 +168,6 @@ No arquivo `database.yml` mudar os campos `username` e `password` para as creden
 * A faixa de um aluno ou professor deve ser alterada manualmente pelo Usuário Comum responsável, após o discente se provar apto para o avanço de faixa.
 
 * Os campos de CPF, CNPJ e CEP fornecidos no momento do cadastro devem ser validados pelo aplicativo quanto à sua formatação antes de serem aceitos pelo sistema.
-
-* O registro de faixa dos alunos deve conter a cor e a data da entrega dela.
 
 ## 4. Diagramas
 
